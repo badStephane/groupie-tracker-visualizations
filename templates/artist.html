@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Faster+One&family=Monoton&family=Oswald&display=swap" rel="stylesheet"> 
+        <link rel="shortcut icon" href="/static/favicon.ico">
+        <link rel="stylesheet" href="/static/style.css">
+        <title>Artist | Groupie Tracker</title>
+    </head>
+    <body>
+        <header>
+            <div class="navbar">
+                <ul>
+                    <li class="header"><a class="active" href="/">Groupie Tracker</a></li>
+                    <li class="menu"><a href="/location">Locations</a></li>
+                    <li class="menu"><a href="/date">Dates</a></li> 
+                  </ul>
+            </div>
+        </header>
+        <h1>Groupie Tracker</h1>
+    <div>
+        <nav>
+            <a class="link" href="/">⬅</a>
+        </nav>
+        <h2>{{.Name}}</h2>
+        <div id="members" class=" ">
+          <img src="{{.Image}}" alt="Group/Artist image">
+          <br>
+          <h2>Members</h2>
+          {{range $key, $value := .Members}}
+            <p>{{$value}}</p>
+          {{end}}
+        </div>
+        <div id="creation" class=" ">
+          <hr>
+          <h2>Creation Date</h2>
+          <p>{{.CreationDate}}</p>
+        </div>
+        <div id="album" class=" ">
+          <hr>
+          <h2>First Album</h2>
+         <p>{{.FirstAlbum}}</p>
+        </div>
+        <div id="concert" class=" ">
+          <hr>
+          <h2>Concert</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>City-Country</th>
+                <th>Dates</th>
+              </tr>
+            </thead>
+              {{range $key, $value := .Relation}}
+              <tbody>
+                {{range $k, $v := $value}}
+                <tr>
+                  <td>{{$key}}</td>
+                  <td>{{$v}}</td>
+                </tr>
+                {{end}}
+              </tbody>
+              {{end}}
+          </table>
+          </div>
+          <br>
+        </div>
+    </div>
+</body>
+</html>

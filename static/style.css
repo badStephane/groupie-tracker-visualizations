@@ -1,0 +1,222 @@
+html {
+  font: 112.5%/1.625 -apple-system,'Segoe UI','Roboto','Helvetica','Arial',sans-serif,'Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol';
+}
+body {
+  background-color: #222831;
+  margin: 0;
+  text-align: center;
+  position:relative;
+  /* display:flex;
+  flex-direction: column; */
+  min-height: 100vh;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #EEEEEE;
+}
+li {
+  float: left;
+}
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 6px 8px;
+  text-decoration: none;
+}
+li a:hover:not(.active) {
+  background-color: #111;
+}
+.active {
+  font-size: 20px;
+  font-family: 'Oswald', sans-serif;
+  background-color: #00ADB5;
+}
+.menu{
+  font-size: 20px;
+  font-family: 'Oswald', sans-serif;
+  float: right;
+  background-color: #222831;
+}
+  .image {
+    border-radius: 50%;
+  }
+  /*artistpage*/
+  #containerArtist{
+    width: 75%;
+    background-color: red;
+  }
+  .errorStatus {
+    color:gray;
+    font-size: 8.0rem;
+    padding:none;
+    margin:0;
+  }
+  .errorMessage{
+    color:#EEEEEE;
+    font-size:2.0rem;
+  }
+  #msg {
+    color: gray;
+    text-align: center  ;
+    font-size: 800%;
+	font-weight: 900    ;
+	background-clip: text;
+	-webkit-background-clip: text;
+	background-image: url('https://cdn.pixabay.com/photo/2018/12/29/08/08/background-3901037_1280.jpg');
+}
+.button-style{
+  background-color: #00ADB5;
+  color: white;
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+.label{
+  color: #f1f4f5;
+text-align: center;
+text-decoration: none;
+font-family: 'Oswald', sans-serif;
+}
+.element {
+  display: inline-block;
+  overflow: hidden;
+  background:#00ADB5  none repeat scroll 0% 0%;
+  border-radius: 0.5rem;
+  margin: 5px;
+  flex-wrap: wrap;
+}
+.element:hover{
+  background:#177477;
+}
+.link {
+  font-size: 4rem;
+  text-align: center;
+  text-decoration: none;
+  text-align: center;
+  color:#00ADB5;
+}
+label{
+  color:#EEEEEE;
+}
+h1 {
+  color:#EEEEEE;
+  font-size: 3.7rem;
+  text-align: center;
+  font-family: 'Monoton', cursive;
+}
+h2 {
+  font-family: 'Faster One', cursive;
+  color: #EEEEEE;
+  font-size: 2.5rem;
+  letter-spacing: -5px;
+  margin-bottom: 10px;
+}
+p {
+  color:white;
+}
+table {
+  color: white;
+  display: table;
+  margin: auto;
+  border-collapse: separate;
+  border-spacing: 2px;
+  text-align: center;
+  width: 50%;
+}
+tr:hover {
+  background-color: rgb(233, 222, 72);
+  color:#222831;
+}
+th {
+  background-color: #00ADB5;
+  color:#ddd;
+  height:70px;
+}
+th, td {
+  border-bottom: 2px solid rgb(211, 206, 206);
+}
+hr {
+  border-top: dashed #00ADB5 4px;
+  border-bottom: none;
+  margin: 100px auto;
+  width: 10%;
+}
+.searchbar{
+  position: relative;
+  display: inline;
+  width: 50%;
+}
+.form{
+  margin-bottom: 15px;
+}
+.search {
+  background-color: #f5f5f5;
+  border: 1px solid grey;
+  border-radius: 5px;
+  font-size: 16px;
+  height: 30px;
+  padding: 3px 25px 3px 30px;
+  outline: 0;
+  width: 30%;
+}
+.search:hover, .search:focus {
+  background-color: white;
+  border: 2.5px solid #00ADB5;
+}
+/*--------------------Find Button---------------------------*/
+.findButton {
+	background-color:#00ADB5;
+	border-radius:0.3rem;
+	display:inline-block;
+	cursor:pointer;
+	color:#fff0ff;
+	font-size:17px;
+	padding:9px 31px;
+	text-decoration:none;
+  border: none;
+}
+.findButton:hover {
+	background-color:#177477;
+}
+.findButton:active {
+	position:relative;
+	top:1px;
+}
+/*--------------------Location style---------------------------*/
+.DivCenter {
+  width: 100%;
+  text-align: center;
+}
+.location {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: center;
+}
+.btn {
+  padding: 5px 0px;
+}
+.button {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 5px;
+  width: 400px;
+  height: 100px;
+  background-color: #00ADB5;
+  margin: 20px;
+  font-size: x-large;
+  text-transform: capitalize;
+  font-weight: 500;
+  font-family: 'Oswald', sans-serif;
+  box-shadow: 0px 4px 4px black;
+  cursor: pointer;
+  color: #fff;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Faster+One&family=Monoton&family=Oswald&display=swap" rel="stylesheet"> 
+    <link rel="shortcut icon" href="/static/favicon.ico">
+    <link rel="stylesheet" href="/static/style.css">
+    <title>ErrorPage | Groupie Tracker</title>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <ul>
+                <li class="header"><a class="active" href="/">Groupie Tracker</a></li>
+                <!-- <li class="menu"><a href="#home">Artists</a></li> -->
+                <li class="menu"><a href="/location">Locations</a></li>
+                <li class="menu"><a href="/date">Dates</a></li> 
+              </ul>
+        </div>
+    </header>
+    <h1 id="msg">Oops!</h1>
+    <h1 class="errorStatus">{{.ErrorNumber}}</h1>
+        <p class="errorMessage">{{.ErrorData}}</p> 
+    <br>
+    <a href="/"><input type="submit" value="GO BACK" class="button-style" /></a>   
+
+</body>
