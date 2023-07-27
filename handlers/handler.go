@@ -45,10 +45,6 @@ func DateDetails(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 	concernedArtists = getConcernedArtist(artistsIndex, Artist)
-	if len(concernedArtists) == 0 {
-		SearchNotFoundHandler(w, r)
-		return
-	}
 	err = tmpl.Execute(w, concernedArtists)
 	if err != nil {
 		ErrorHandler(500, w, r)
@@ -97,10 +93,6 @@ func LocDetails(w http.ResponseWriter, r *http.Request) {
 	}
 	concernedArtists = getConcernedArtist(artistsIndex, Artist)
 	//if no artis has been found for the key word, display not found page
-	if len(concernedArtists) == 0 {
-		SearchNotFoundHandler(w, r)
-		return
-	}
 	err = tmpl.Execute(w, concernedArtists)
 	if err != nil {
 		ErrorHandler(500, w, r)

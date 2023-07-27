@@ -15,7 +15,6 @@ func main() {
 
 	mux.HandleFunc("/", handlers.HomeHandler)
 	mux.HandleFunc("/artist/", handlers.ArtistHandler)
-	mux.HandleFunc("/search", handlers.SearchHandler)
 	mux.HandleFunc("/date", handlers.DateHandler)
 	mux.HandleFunc("/location", handlers.LocationHandler)
 	mux.HandleFunc("/location/locationdetails/", handlers.LocDetails)
