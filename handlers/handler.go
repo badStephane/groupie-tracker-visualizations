@@ -1,6 +1,7 @@
 package handlers
 
 import (
+	"fmt"
 	"net/http"
 	"regexp"
 	"strconv"
@@ -209,7 +210,8 @@ func ArtistHandler(w http.ResponseWriter, r *http.Request) {
 		ErrorHandler(500, w, r)
 		return
 	}
-	if id < 0 || id > len(Artist) {
+	fmt.Println(id)
+	if id < 0 || id > len(Artist)-1 {
 		ErrorHandler(400, w, r)
 		return
 	}
