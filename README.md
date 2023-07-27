@@ -19,13 +19,28 @@ Groupie tracker visualizations consists of manipulating the data coming from the
 
 # Usage
 
-    go run main.go or go run .
+   _make sure you are in project directory_
+
+   **Examples how to run the program:**
+
+```bash
+go run main.go or go run .
+```
+
+OR
+
+```bash
+chmod +x watch-run.sh
+./watch-run.sh
+```
+NEXT
+
     Open http://localhost:8080/ in a browser
 
 
-# Author
+## Author
 
-    ABDOURAHMANE BALDE - abdbalde
-    STEPHANE BADIANE - sbadiane
+- STEPHANE BADIANE - sbadiane
+- ABDOURAHMANE BALDE - abdbalde
 
 
